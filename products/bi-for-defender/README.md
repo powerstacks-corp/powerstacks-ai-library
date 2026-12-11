@@ -20,6 +20,8 @@ Not covered yet: Microsoft Defender Antivirus health, security configuration (in
 
 See the [getting started guide](../../docs/getting-started.md). Install the folder [`skills/security-operations-analyst`](skills/security-operations-analyst/SKILL.md).
 
+If your AI assistant limits a skill to 20 files, use the compact package [`compact/security-operations-analyst-compact.zip`](compact/security-operations-analyst-compact.zip) instead. It doesn't save answers or create presentations and reports.
+
 ### Example Questions
 
 - "Act as my security operations analyst. Give me today's security briefing."

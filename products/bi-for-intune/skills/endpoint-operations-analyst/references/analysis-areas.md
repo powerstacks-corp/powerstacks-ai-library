@@ -44,6 +44,7 @@ Add `Scope` filters (for example `Device[OS] = "Windows 11"`) inside `CALCULATET
 DAX notes:
 
 - Quote table names in single quotes. `Application` is a reserved word and fails unquoted.
+- Do not name a variable `id`. It is a DAX reserved word and `VAR id =` fails with a syntax error even though other short names work. Use `dv` or a descriptive name.
 - Exclude BLANK before comparing day counts.
 - Test Boolean flags as TRUE or not TRUE (`== TRUE()` or `<> TRUE()`); flags are often blank instead of FALSE. A plain `= FALSE()` also matches BLANK (for example `Disk S.M.A.R.T Predict Failure`, which is often blank).
 - Several `Device` records can share one `Intune Device ID` across sources. When you group or filter by `Device` columns (OS, ownership, check-in) for a device set, repeat the managed filter (`Is Managed = TRUE`, `Managed By` in `Intune` or `Co-Managed`) so attributes from non-managed records do not leak in.

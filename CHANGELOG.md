@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11: Compact Packages
+
+- Added a compact package of each skill for AI assistants that limit how many files a skill can have: `products/bi-for-intune/compact/endpoint-operations-analyst-compact.zip` and `products/bi-for-defender/compact/security-operations-analyst-compact.zip`. Each is one ZIP file with `SKILL.md` at the root and fewer than 20 files.
+- The compact packages run the same briefings and quick questions as the full skills (Endpoint Operations Analyst 0.12.0-preview, Security Operations Analyst 0.2.0-preview). They don't include saved answers, executive presentations, or HTML reports.
+- Both skills: the DAX query notes now say not to name a variable `id`, which is a reserved word in DAX.
+
 ## 2026-10-24: Quick Questions and Saved Answers
 
 - **Endpoint Operations Analyst** 0.12.0-preview and **Security Operations Analyst** 0.2.0-preview answer short, single questions (for example "How many devices haven't checked in for 30 days?") with one query each, without running the full briefing.

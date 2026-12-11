@@ -20,6 +20,8 @@ On request, it turns the briefing into an executive PowerPoint presentation and 
 
 See the [getting started guide](../../docs/getting-started.md). Install the folder [`skills/endpoint-operations-analyst`](skills/endpoint-operations-analyst/SKILL.md).
 
+If your AI assistant limits a skill to 20 files, use the compact package [`compact/endpoint-operations-analyst-compact.zip`](compact/endpoint-operations-analyst-compact.zip) instead. It doesn't save answers or create presentations and reports.
+
 ### Example Questions
 
 - "Act as my endpoint operations analyst. Give me the five things my team should investigate this morning."
