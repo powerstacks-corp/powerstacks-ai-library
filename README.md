@@ -13,6 +13,8 @@ AI skills for PowerStacks BI products. A skill teaches an AI assistant how to re
 
 Both skills can also turn a briefing into an executive PowerPoint presentation and a one-page interactive HTML report.
 
+Each skill also comes as a compact package: one ZIP file with fewer than 20 files, for AI assistants that limit how many files a skill can have. The compact package runs the same briefings and quick questions, but doesn't save answers or create presentations and reports. See [If your assistant limits the files in a skill](docs/getting-started.md#if-your-assistant-limits-the-files-in-a-skill).
+
 ## How It Works
 
 1. Your AI assistant loads the skill folder.
@@ -26,7 +28,7 @@ The skills don't send your data to PowerStacks, and they never change your seman
 - BI for Intune or BI for Defender deployed in your Power BI workspace, with a completed data refresh.
 - Build permission on that product's semantic model.
 - Your Power BI administrator enables the tenant setting **Users can use the Power BI Model Context Protocol server endpoint (preview)**.
-- An AI assistant that can load skill folders (`SKILL.md`) and connect to remote MCP servers.
+- An AI assistant that can load skill folders (`SKILL.md`) or skill ZIP files, and connect to remote MCP servers.
 - For presentations and HTML reports only: Python 3.9 or later on the computer that runs the assistant, and the `python-pptx` package for presentations.
 
 ## Get Started

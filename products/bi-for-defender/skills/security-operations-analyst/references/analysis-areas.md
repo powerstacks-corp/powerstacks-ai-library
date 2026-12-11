@@ -55,6 +55,7 @@ Add `Scope` filters (for example `Device[OS] = "Windows 11"`) inside the `Pop` d
 DAX notes:
 
 - Quote table names in single quotes.
+- Do not name a variable `id`. It is a DAX reserved word and `VAR id =` fails with a syntax error even though other short names work. Use `dv` or a descriptive name.
 - Test flags as TRUE or not TRUE; flags can be blank instead of FALSE.
 - Count distinct devices in a table variable with `COUNTROWS ( DISTINCT ( SELECTCOLUMNS ( <table>, "d", [Dev] ) ) )`.
 - Never count from the `Vulnerability` catalog directly, and never rely on an unfiltered path through `User Devices`.

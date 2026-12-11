@@ -35,6 +35,22 @@ Copy the folder for your product into your AI assistant's skills folder. Copy th
 
 If you own both products, install both folders.
 
+### If Your Assistant Limits the Files in a Skill
+
+Some AI assistants limit a skill to 20 files, or take a skill only as a single ZIP file. The full skill folders have more files than that. For those assistants, use the compact package instead:
+
+| Product | Compact package |
+| --- | --- |
+| BI for Intune | [`products/bi-for-intune/compact/endpoint-operations-analyst-compact.zip`](../products/bi-for-intune/compact/endpoint-operations-analyst-compact.zip) |
+| BI for Defender | [`products/bi-for-defender/compact/security-operations-analyst-compact.zip`](../products/bi-for-defender/compact/security-operations-analyst-compact.zip) |
+
+`SKILL.md` is at the root of the ZIP file, so you can upload the file as it is. If your assistant needs a folder instead, extract the ZIP file into a folder with the same name as the skill (for example `endpoint-operations-analyst`).
+
+The compact package runs the same briefings and quick questions as the full skill. It differs in two ways:
+
+- It doesn't save answers, so every question runs a query.
+- It can't create executive presentations or HTML reports (Step 7).
+
 ## Step 3: Connect the Power BI MCP Server
 
 Add the Microsoft Power BI MCP server to your AI assistant as a remote (HTTP) MCP server:
@@ -77,7 +93,7 @@ You can follow up in plain English, for example:
 
 ## Step 7: Create an Executive Presentation or HTML Report (Optional)
 
-Ask: "Turn this briefing into an executive presentation and an HTML report."
+Ask: "Turn this briefing into an executive presentation and an HTML report." This step needs the full skill folder; the compact package doesn't include it.
 
 - **Presentation:** a PowerPoint file in the PowerStacks design, with editable charts. To use your own design, give the assistant your template file (.pptx or .potx) and ask it to use that template.
 - **HTML report:** one self-contained file with status tiles, charts, and filters. It's a snapshot; ask again to regenerate it with newer data. To preview it, ask the assistant to open it locally. The preview runs only on your computer.
@@ -92,3 +108,4 @@ Ask: "Turn this briefing into an executive presentation and an HTML report."
 | "Missing columns" at the start of a briefing | Update BI for Intune or BI for Defender to the latest version, then refresh the data. |
 | Old data in the briefing | Check the semantic model's refresh history in the Power BI service. The briefing always shows when the data was collected. |
 | Presentation fails | Python 3.9 or later and `python-pptx` are installed on the computer that runs the assistant. |
+| The assistant rejects the skill because it has too many files | Use the compact package. See [If your assistant limits the files in a skill](#if-your-assistant-limits-the-files-in-a-skill). |
